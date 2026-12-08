@@ -1,0 +1,5 @@
+# JitPack builds com.github.kalasyan:recompa-sdk:<tag> from the GitHub mirror.
+jdk:
+  - openjdk17
+install:
+  - ./gradlew :sdk:publishReleasePublicationToMavenLocal

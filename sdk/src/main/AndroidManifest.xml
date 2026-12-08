@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Lets the port see Recompa on Android 11 and later (package visibility). -->
+    <queries>
+        <package android:name="io.github.kalasyan.recompa" />
+    </queries>
+
+    <application>
+        <!-- Tells Recompa that this app speaks the protocol, and which version. -->
+        <meta-data
+            android:name="io.github.kalasyan.recompa.sdk.VERSION"
+            android:value="1" />
+    </application>
+</manifest>
